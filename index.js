@@ -36,8 +36,8 @@ function exibirResultado(vitorias, derrotas) {
 }
 
 // Exemplo de uso:
-exibirResultado(110,25)     // Saldo: 85,Nível: Imortal
-exibirResultado(25, 10);    // Saldo: 15,Nível: Prata
-exibirResultado(65, 20);    // Saldo: 45, Nível: Ouro  
-exibirResultado(92, 13);    // Saldo: 79, Nível: Lendário
-exibirResultado(5, 15);     // Saldo: -10, Nível: Ferro
+exibirResultado(110, 25)    // Saldo: 85,Nível: Imortal
+exibirResultado(25, 10)    // Saldo: 15,Nível: Prata
+exibirResultado(65, 20)    // Saldo: 45, Nível: Ouro  
+exibirResultado(92, 13)    // Saldo: 79, Nível: Lendário
+exibirResultado(5, 15)     // Saldo: -10, Nível: Ferro
